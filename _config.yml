@@ -17,11 +17,11 @@ minimal_mistakes_skin    : "default" # "air", "aqua", "contrast", "dark", "dirt"
 # Site Settings
 locale                   : "zh-CN"
 direction                : # "ltr" (default), "rtl" # set the direction of the page
-title                    : 二月鸟的博客
+title                    : 离暗的博客
 title_separator          : "-"
 subtitle                 : # site tagline that appears below site title in masthead
-name                     : "二月鸟"
-description              : "二月鸟的技术博客，专注于学习客户端和记录学习过程"
+name                     : "离暗"
+description              : "离暗的技术博客，专注于学习客户端和记录学习过程"
 url                      : "https://ljp3315.github.io"
 baseurl                  : ""
 repository               : "LJP3315/LJP3315.github.io"
@@ -114,7 +114,7 @@ analytics:
 
 # Site Author
 author:
-  name             : 二月鸟
+  name             : 离暗
   avatar           : /assets/images/author-avatar-432.jpg
   bio              : "
   软件工程在读<br>

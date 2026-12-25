@@ -17,7 +17,10 @@ title: "个人首页"
 
 ### 我的项目
 
+* 个人任务管理与提醒系统 - JustToDo
+* 基于LLM的RPG对话游戏 - 心语回响
 * 还在打磨......
+
 
 ![卡提希娅](/assets/images/卡提希娅.jpg){: loading="lazy"}
 
